@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DSA_SEARCH/DSA_SEARCH.vcxproj" Id="fcda0e9b-c784-45bb-8222-e54bb88fce04" />
+</Solution>
